@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Your Tech Solution</title>
+
+    <!-- Bootstrap CSS for extra functionality -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header class="header">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a href="#" class="logo"> <i class="fas fa-laptop"></i> TechStore </a>
+
+        <!-- Navigation Menu -->
+        <nav>
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <!-- Mobile Menu Toggle -->
+          <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <h1>Latest Tech at Your Fingertips</h1>
+        <p>
+          Discover cutting-edge technology and premium electronics with
+          unbeatable prices and quality
+        </p>
+        <a href="#products" class="cta-button">
+          <i class="fas fa-shopping-cart"></i> Shop Now
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== PRODUCT SECTION ========== -->
+    <section class="products" id="products">
+      <div class="products-container">
+        <h2 class="section-title">Featured Products</h2>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+              alt="MacBook Pro"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">MacBook Pro 14"</h3>
+              <p class="product-description">
+                Powerful laptop with M2 chip, stunning Retina display, and
+                all-day battery life. Perfect for professionals and creatives.
+              </p>
+              <div class="product-price">$1,999</div>
+              <button class="shop-now-btn">
+                <i class="fas fa-cart-plus"></i> Shop Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+              alt="iPhone 14"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">iPhone 14 Pro</h3>
+              <p class="product-description">
+                Latest iPhone with Dynamic Island, 48MP camera system, and A16
+                Bionic chip for ultimate performance.
+              </p>
+              <div class="product-price">$999</div>
+              <button class="shop-now-btn">
+                <i class="fas fa-cart-plus"></i> Shop Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+              alt="AirPods Pro"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">AirPods Pro</h3>
+              <p class="product-description">
+                Premium wireless earbuds with active noise cancellation, spatial
+                audio, and adaptive transparency mode.
+              </p>
+              <div class="product-price">$249</div>
+              <button class="shop-now-btn">
+                <i class="fas fa-cart-plus"></i> Shop Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+              alt="Gaming Setup"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Gaming Monitor 27"</h3>
+              <p class="product-description">
+                4K gaming monitor with 144Hz refresh rate, HDR support, and
+                ultra-low input lag for competitive gaming.
+              </p>
+              <div class="product-price">$699</div>
+              <button class="shop-now-btn">
+                <i class="fas fa-cart-plus"></i> Shop Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-content">
+          <!-- Company Info -->
+          <div class="footer-section">
+            <h3><i class="fas fa-laptop"></i> TechStore</h3>
+            <p>
+              Your trusted partner for the latest technology and premium
+              electronics. We provide quality products with excellent customer
+              service.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+
+          <!-- Customer Service -->
+          <div class="footer-section">
+            <h3>Customer Service</h3>
+            <a href="#">Help Center</a>
+            <a href="#">Shipping Info</a>
+            <a href="#">Returns</a>
+            <a href="#">Track Your Order</a>
+            <a href="#">Support</a>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> 123 Tech Street, Digital
+              City
+            </p>
+            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> info@techstore.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</p>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 TechStore. All rights reserved. | Designed with ❤️ for
+            tech enthusiasts
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS for additional functionality -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
